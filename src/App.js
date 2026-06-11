@@ -105,6 +105,8 @@ import CandidateAddAnnouncement from './components/Candidate/CandidateAnnounceme
 import RegisterMentor from "./components/Pages/Login/RegisterMentor"
 import RegisterCandidate from "./components/Pages/Login/RegisterCandidate";
 
+import CreateCertificate from "./components/Admin/Certificate/CreateCertificate";
+
 function App() {
   return (
     <Router>
@@ -146,6 +148,7 @@ function App() {
           path="/certification-categories"
           element={<CertificationCategories />}
         />
+        <Route path="/create-certificate" element={<CreateCertificate />} />
         <Route path="/learning" element={<Learning />} />
         <Route path="/learning/module/:id" element={<ModuleDetail />} />
         <Route path="/add-learning" element={<AddLearning />} />
